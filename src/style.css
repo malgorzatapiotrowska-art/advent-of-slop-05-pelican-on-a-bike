@@ -1,0 +1,19 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1f5f86; }
+body { font-family: ui-rounded, "Nunito", system-ui, sans-serif; touch-action: none; user-select: none; -webkit-user-select: none; }
+canvas { display: block; }
+.hud { position: fixed; top: 10px; left: 12px; display: flex; gap: 14px; align-items: baseline; color: #fff;
+  font-weight: 800; font-size: 20px; text-shadow: 0 2px 4px rgba(0,0,0,.35); pointer-events: none; }
+.hud .hearts { color: #ff6b6b; letter-spacing: 2px; font-size: 22px; }
+.hud .best { font-size: 14px; opacity: .85; font-weight: 700; }
+.overlay { position: fixed; inset: 0; display: grid; place-items: center; padding: 16px;
+  background: rgba(15,40,60,.28); transition: opacity .25s; }
+.overlay.hidden { opacity: 0; pointer-events: none; }
+.card { max-width: 460px; background: #fffaf0; color: #1f3a4d; border-radius: 22px; padding: 26px 28px;
+  text-align: center; box-shadow: 0 18px 50px rgba(0,0,0,.3); border: 4px solid #f7c948; }
+.card h1 { margin: 0 0 10px; font-size: 34px; color: #e4572e; }
+.card p { line-height: 1.45; margin: 8px 0; }
+.card .big { font-size: 44px; font-weight: 900; margin: 4px 0; color: #1e88e5; }
+.card .keys, .card .small { font-size: 14px; opacity: .8; }
+.card button { margin-top: 12px; font: inherit; font-weight: 800; font-size: 18px; border: 0; border-radius: 999px;
+  padding: 12px 26px; background: #1e88e5; color: #fff; cursor: pointer; box-shadow: 0 4px 0 #125ea6; }
+.card button:hover { background: #2196f3; }
